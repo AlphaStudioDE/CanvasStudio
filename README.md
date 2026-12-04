@@ -1,6 +1,6 @@
 # Canvas Studio
 
-**Free 3D design software for Windows and Linux that works offline.**
+**Free 3D design software for Windows, Linux and macOS that works offline.**
 
 Canvas Studio gives makers and 3D printing enthusiasts a workspace for designing parts that need to fit. Start with the familiar ease of Tinkercad and use more precise tools as your design takes shape.
 
@@ -8,9 +8,13 @@ Canvas Studio gives makers and 3D printing enthusiasts a workspace for designing
 2. **Get the dimensions and placement right.** Enter exact sizes, snap parts to the grid, align or mirror them, and use linear or circular repeats for evenly spaced features. Use a 2D sketch and extrude it when you need a custom profile. Measure between points, edges, or faces and use a live section to check clearances inside the model.
 3. **Finish the part.** Chamfer edges for a beveled finish or round them with fillets. Add surface text, paint, or a relief texture where it suits the design. Save the editable project, then export STL or 3MF for slicing, or STEP for further CAD work when the geometry supports it.
 
-**[Try Canvas Studio in your browser](https://alphastudiode.github.io/CanvasStudio/)** · **[Windows and Linux downloads and release notes](https://github.com/AlphaStudioDE/CanvasStudio/releases)** · [Po polsku](#canvas-studio-po-polsku)
+**[Try Canvas Studio in your browser](https://alphastudiode.github.io/CanvasStudio/)** · **[Desktop downloads, experimental Android APK and release notes](https://github.com/AlphaStudioDE/CanvasStudio/releases)** · [Po polsku](#canvas-studio-po-polsku)
 
-### Install Canvas Studio on Android
+Version 2.1.0 adds larger OBJ imports and background mesh processing. For Mac, choose arm64 for Apple Silicon or x64 for Intel. These builds are ad hoc signed and not notarized by Apple. macOS may block opening them.
+
+### Android app or browser
+
+Download the experimental APK from Releases for offline modeling, or use the browser as shown below.
 
 Open Canvas Studio in Chrome. Tap **⋮ → Install app**, or **⋮ → Install and create shortcut → Install**. Then open Canvas Studio from its home screen icon to use it without the browser address bar. [Open Canvas Studio](https://alphastudiode.github.io/CanvasStudio/)
 
@@ -71,7 +75,7 @@ The desktop app keeps your project library on your machine. Optional AI integrat
 
 ## Canvas Studio po polsku
 
-**Canvas Studio to całkowicie darmowy program do projektowania 3D na Windows i Linuksa, który działa offline.** Zacznij tak prosto jak w Tinkercadzie, a po dokładniejsze narzędzia sięgaj w miarę rozwoju projektu.
+**Canvas Studio to całkowicie darmowy program do projektowania 3D na Windows, Linuksa i macOS, który działa offline.** Zacznij tak prosto jak w Tinkercadzie, a po dokładniejsze narzędzia sięgaj w miarę rozwoju projektu.
 
 1. **Zbuduj model z prostych brył.** Umieść prostopadłościany, walce i inne kształty na płaszczyźnie roboczej. Łącz je w jedną bryłę albo oznacz kształt jako otwór, żeby odjąć go od innego. Na przykład wspornik możesz złożyć z dwóch prostopadłościanów, a walcami wyciąć otwory na śruby.
 2. **Dopasuj wymiary i położenie.** Wpisuj dokładne wymiary, korzystaj z przyciągania do siatki, wyrównuj i odbijaj elementy. Powtórzenia liniowe i kołowe pomagają zachować równe odstępy. Własny obrys narysuj w szkicu 2D i wyciągnij go do bryły. Sprawdź odległości między punktami, krawędziami lub powierzchniami, a wnętrze modelu obejrzyj w podglądzie przekroju.
@@ -81,9 +85,13 @@ The desktop app keeps your project library on your machine. Optional AI integrat
 - **Od rysunku technicznego do modelu.** OCR odczytuje oznaczenia wymiarów. Możesz sprawdzić odczyt i zatwierdzić przypisanie obsługiwanych wymiarów do geometrii.
 - **Prezentacja i nagrywanie.** Wyznacz punkty kamery, wygnij trasę i zmień tempo na poszczególnych odcinkach. Do wyboru jest 20 tras, m.in. pełne orbity, spirale i wiry. Własne trasy możesz zapisać jako szablony.
 
-**[Otwórz Canvas Studio w przeglądarce](https://alphastudiode.github.io/CanvasStudio/)** · **[Wydania na Windows i Linuksa](https://github.com/AlphaStudioDE/CanvasStudio/releases)**
+**[Otwórz Canvas Studio w przeglądarce](https://alphastudiode.github.io/CanvasStudio/)** · **[Wydania na komputery i eksperymentalny APK na Androida](https://github.com/AlphaStudioDE/CanvasStudio/releases)**
 
-### Zainstaluj Canvas Studio na Androidzie
+Wersja 2.1.0 obsługuje większe pliki OBJ i przenosi część obliczeń do tła. Na Macu wybierz arm64 dla Apple Silicon lub x64 dla Intela. Obie paczki mają podpis ad hoc bez notaryzacji Apple. macOS może zablokować ich otwarcie.
+
+### Android w aplikacji lub przeglądarce
+
+W wydaniach znajdziesz eksperymentalny APK do pracy offline. Możesz też skorzystać z przeglądarki zgodnie z poniższą instrukcją.
 
 Otwórz Canvas Studio w Chrome. Wybierz **⋮ → Zainstaluj aplikację** lub **⋮ → Zainstaluj i utwórz skrót → Zainstaluj**. Potem uruchom Canvas Studio z ikony na ekranie głównym, aby korzystać z edytora bez paska adresu przeglądarki. [Otwórz Canvas Studio](https://alphastudiode.github.io/CanvasStudio/)
 
